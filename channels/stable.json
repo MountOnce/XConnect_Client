@@ -1,0 +1,8 @@
+{
+  "channel": "stable",
+  "updated": "2026-11-29T11:28:21.466791Z",
+  "manifests": {
+    "windows": "https://raw.githubusercontent.com/MountOnce/XConnect_Client/main/channels/windows.json",
+    "android": "https://raw.githubusercontent.com/MountOnce/XConnect_Client/main/channels/android.json"
+  }
+}

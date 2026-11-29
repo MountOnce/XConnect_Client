@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "app_id": "xconnect-vpn",
+  "platform": "windows",
+  "channel": "stable",
+  "enabled": true,
+  "latest": {
+    "version": "3.0.1",
+    "build": 2,
+    "released_at": "2026-11-29T11:28:21.466791Z",
+    "minimum_supported_version": "0.1.5",
+    "mandatory": false,
+    "title": "XConnect VPN 3.0.1",
+    "notes": "РђРІС‚РѕРѕР±РЅРѕРІР»РµРЅРёСЏ XConnect VPN РїРµСЂРµРІРµРґРµРЅС‹ РЅР° СЂРµРїРѕР·РёС‚РѕСЂРёР№ MountOnce.",
+    "release_page": "https://github.com/MountOnce/XConnect_Client/releases/tag/v3.0.1",
+    "artifacts": [
+      {
+        "type": "zip",
+        "arch": "x64",
+        "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.1/XConnectVPN-3.0.1.zip",
+        "sha256": "5a3ab4675079ec1ef88a65ef4ed1334a491d39904cc04611002bf24e1d92d801",
+        "size": 53597054
+      },
+      {
+        "type": "exe",
+        "arch": "x64",
+        "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.1/XConnectVPNInstaller-3.0.1.exe",
+        "sha256": "9daa0fa66dd09d8d2002a3b09e03309093b88480942937bf34684dc4294ae4e5",
+        "size": 53891072
+      }
+    ]
+  }
+}
