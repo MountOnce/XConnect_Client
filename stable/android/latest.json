@@ -5,22 +5,43 @@
   "channel": "stable",
   "enabled": true,
   "latest": {
-    "version": "3.0.2",
-    "build": 3,
-    "released_at": "2026-11-29T11:56:12.581092Z",
+    "version": "3.0.3",
+    "build": 4,
+    "released_at": "2026-11-29T12:15:38Z",
     "minimum_supported_version": "0.1.0",
     "mandatory": false,
-    "title": "XConnect VPN 3.0.2",
-    "notes": "РђРІС‚РѕРѕР±РЅРѕРІР»РµРЅРёСЏ XConnect VPN РїРµСЂРµРІРµРґРµРЅС‹ РЅР° СЂРµРїРѕР·РёС‚РѕСЂРёР№ MountOnce.",
-    "release_page": "https://github.com/MountOnce/XConnect_Client/releases/tag/v3.0.2",
+    "title": "XConnect VPN 3.0.3",
+    "notes": "Исправлен запуск Android.",
+    "release_page": "https://github.com/MountOnce/XConnect_Client/releases/tag/v3.0.3",
     "artifacts": [
       {
         "type": "apk",
         "arch": "arm64-v8a",
-        "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.2/XConnectVPN-3.0.2.apk",
-        "sha256": "2a269be1dac05e486eb3e1d598a3d734631ae9e27425d194b10de697705cb082",
-        "size": 105832227
+        "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.3/XConnectVPN-3.0.3.apk",
+        "sha256": "02c1b68cd9a4adc35f8ecf1a1168f94f011b39e6bea569c9cd97228c1203a856",
+        "size": 105897763
       }
     ]
-  }
+  },
+  "history": [
+    {
+      "version": "3.0.2",
+      "build": 3,
+      "released_at": "2026-11-29T11:56:12.581092Z",
+      "minimum_supported_version": "0.1.0",
+      "mandatory": false,
+      "title": "XConnect VPN 3.0.2",
+      "notes": "РђРІС‚РѕРѕР±РЅРѕРІР»РµРЅРёСЏ XConnect VPN РїРµСЂРµРІРµРґРµРЅС‹ РЅР° СЂРµРїРѕР·РёС‚РѕСЂРёР№ MountOnce.",
+      "release_page": "https://github.com/MountOnce/XConnect_Client/releases/tag/v3.0.2",
+      "artifacts": [
+        {
+          "type": "apk",
+          "arch": "arm64-v8a",
+          "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.2/XConnectVPN-3.0.2.apk",
+          "sha256": "2a269be1dac05e486eb3e1d598a3d734631ae9e27425d194b10de697705cb082",
+          "size": 105832227
+        }
+      ]
+    }
+  ]
 }
