@@ -3,20 +3,20 @@
   "channel": "stable",
   "enabled": true,
   "latest": {
-    "version": "3.0.1",
-    "build": 2,
-    "released_at": "2026-11-29T11:28:21.466791Z",
-    "title": "XConnect VPN 3.0.1",
+    "version": "3.0.2",
+    "build": 3,
+    "released_at": "2026-11-29T11:56:12.581092Z",
+    "title": "XConnect VPN 3.0.2",
     "notes": "РђРІС‚РѕРѕР±РЅРѕРІР»РµРЅРёСЏ XConnect VPN РїРµСЂРµРІРµРґРµРЅС‹ РЅР° СЂРµРїРѕР·РёС‚РѕСЂРёР№ MountOnce.",
     "mandatory": false,
-    "release_page": "https://github.com/MountOnce/XConnect_Client/releases/tag/v3.0.1",
+    "release_page": "https://github.com/MountOnce/XConnect_Client/releases/tag/v3.0.2",
     "artifacts": [
       {
         "type": "apk",
         "arch": "arm64-v8a",
-        "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.1/XConnectVPN-3.0.1.apk",
-        "sha256": "5fa86f39ea23ffada06c167575423ba7674c479118cf0450c4a940c607fbbb17",
-        "size": 108429091
+        "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.2/XConnectVPN-3.0.2.apk",
+        "sha256": "2a269be1dac05e486eb3e1d598a3d734631ae9e27425d194b10de697705cb082",
+        "size": 105832227
       }
     ]
   },

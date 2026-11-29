@@ -5,28 +5,28 @@
   "channel": "stable",
   "enabled": true,
   "latest": {
-    "version": "3.0.1",
-    "build": 2,
-    "released_at": "2026-11-29T11:28:21.466791Z",
+    "version": "3.0.2",
+    "build": 3,
+    "released_at": "2026-11-29T11:56:12.581092Z",
     "minimum_supported_version": "0.1.5",
     "mandatory": false,
-    "title": "XConnect VPN 3.0.1",
+    "title": "XConnect VPN 3.0.2",
     "notes": "РђРІС‚РѕРѕР±РЅРѕРІР»РµРЅРёСЏ XConnect VPN РїРµСЂРµРІРµРґРµРЅС‹ РЅР° СЂРµРїРѕР·РёС‚РѕСЂРёР№ MountOnce.",
-    "release_page": "https://github.com/MountOnce/XConnect_Client/releases/tag/v3.0.1",
+    "release_page": "https://github.com/MountOnce/XConnect_Client/releases/tag/v3.0.2",
     "artifacts": [
       {
         "type": "zip",
         "arch": "x64",
-        "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.1/XConnectVPN-3.0.1.zip",
-        "sha256": "5a3ab4675079ec1ef88a65ef4ed1334a491d39904cc04611002bf24e1d92d801",
-        "size": 53597054
+        "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.2/XConnectVPN-3.0.2.zip",
+        "sha256": "34d9aa61148de9e1ed86d3b61990cab8334f1b6df31c067e7a9b50c1c18bef0a",
+        "size": 53603025
       },
       {
         "type": "exe",
         "arch": "x64",
-        "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.1/XConnectVPNInstaller-3.0.1.exe",
-        "sha256": "9daa0fa66dd09d8d2002a3b09e03309093b88480942937bf34684dc4294ae4e5",
-        "size": 53891072
+        "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.2/XConnectVPNInstaller-3.0.2.exe",
+        "sha256": "67a70df1b8e5eab534fce6c8aba8624e83d1425ea5572d8e7ee60c3bc66522c4",
+        "size": 52602880
       }
     ]
   }
