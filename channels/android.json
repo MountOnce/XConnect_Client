@@ -18,7 +18,8 @@
         "size": 105897807,
         "sha256": "65ad0379e61d9bf8264ceab0b4c21c787bcb43a72c070f3320fa3e8d5ad6697c"
       }
-    ]
+    ],
+    "minimum_supported_version": "0.0.0"
   },
   "history": [
     {
@@ -57,5 +58,7 @@
         }
       ]
     }
-  ]
+  ],
+  "schema_version": 1,
+  "app_id": "xconnect-vpn"
 }
