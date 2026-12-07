@@ -3,24 +3,42 @@
   "channel": "stable",
   "enabled": true,
   "latest": {
-    "version": "3.0.3",
-    "build": 4,
-    "released_at": "2026-11-29T12:15:38Z",
-    "title": "XConnect VPN 3.0.3",
-    "notes": "Исправлен запуск Android.",
+    "version": "3.0.4",
+    "build": 5,
+    "released_at": "2026-12-07T16:47:29Z",
+    "title": "XConnect VPN 3.0.4",
+    "notes": "Основной домен приложения: xconnect-wpn.cc.\n\n- Добавлено автоматическое переключение API и кабинета на резервные домены при сетевой ошибке.\n- Сохранено штатное обновление истёкшей сессии, без повторной отправки неопределённых запросов.\n- Обновлены ссылки на сайт, кабинет и документы.\n\nСсылки на подписки и настройки VPN не меняются. Обновления по-прежнему проверяются через GitHub.",
     "mandatory": false,
-    "release_page": "https://github.com/MountOnce/XConnect_Client/releases/tag/v3.0.3",
+    "release_page": "https://github.com/MountOnce/XConnect_Client/releases/tag/v3.0.4",
     "artifacts": [
       {
         "type": "apk",
         "arch": "arm64-v8a",
-        "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.3/XConnectVPN-3.0.3.apk",
-        "sha256": "02c1b68cd9a4adc35f8ecf1a1168f94f011b39e6bea569c9cd97228c1203a856",
-        "size": 105897763
+        "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.4/XConnectVPN-3.0.4.apk",
+        "size": 105897807,
+        "sha256": "65ad0379e61d9bf8264ceab0b4c21c787bcb43a72c070f3320fa3e8d5ad6697c"
       }
     ]
   },
   "history": [
+    {
+      "version": "3.0.3",
+      "build": 4,
+      "released_at": "2026-11-29T12:15:38Z",
+      "title": "XConnect VPN 3.0.3",
+      "notes": "Исправлен запуск Android.",
+      "mandatory": false,
+      "release_page": "https://github.com/MountOnce/XConnect_Client/releases/tag/v3.0.3",
+      "artifacts": [
+        {
+          "type": "apk",
+          "arch": "arm64-v8a",
+          "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.3/XConnectVPN-3.0.3.apk",
+          "sha256": "02c1b68cd9a4adc35f8ecf1a1168f94f011b39e6bea569c9cd97228c1203a856",
+          "size": 105897763
+        }
+      ]
+    },
     {
       "version": "3.0.2",
       "build": 3,

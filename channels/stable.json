@@ -1,6 +1,6 @@
 {
   "channel": "stable",
-  "updated": "2026-11-29T11:56:12.581092Z",
+  "updated": "2026-12-07T16:47:29Z",
   "manifests": {
     "windows": "https://raw.githubusercontent.com/MountOnce/XConnect_Client/main/channels/windows.json",
     "android": "https://raw.githubusercontent.com/MountOnce/XConnect_Client/main/channels/android.json"
