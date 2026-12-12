@@ -3,32 +3,58 @@
   "channel": "stable",
   "enabled": true,
   "latest": {
-    "version": "3.0.4",
-    "build": 5,
-    "released_at": "2026-12-07T16:47:29Z",
-    "title": "XConnect VPN 3.0.4",
-    "notes": "Основной домен приложения: xconnect-wpn.cc.\n\n- Добавлено автоматическое переключение API и кабинета на резервные домены при сетевой ошибке.\n- Сохранено штатное обновление истёкшей сессии, без повторной отправки неопределённых запросов.\n- Обновлены ссылки на сайт, кабинет и документы.\n\nСсылки на подписки и настройки VPN не меняются. Обновления по-прежнему проверяются через GitHub.",
+    "version": "3.0.5",
+    "build": 6,
+    "released_at": "2026-12-12T00:34:20Z",
+    "title": "XConnect VPN 3.0.5",
+    "notes": "Если все встроенные API-домены недоступны, приложение проверит дополнительные домены из списка на GitHub.",
     "mandatory": false,
-    "release_page": "https://github.com/MountOnce/XConnect_Client/releases/tag/v3.0.4",
+    "release_page": "https://github.com/MountOnce/XConnect_Client/releases/tag/v3.0.5",
     "artifacts": [
       {
         "type": "zip",
         "arch": "x64",
-        "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.4/XConnectVPN-3.0.4.zip",
-        "size": 53613831,
-        "sha256": "aa7bec1c69e1709e2231b29252836661cda7cdc841407c67d8069517727cde4e"
+        "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.5/XConnectVPN-3.0.5.zip",
+        "size": 52319130,
+        "sha256": "e88ad141956604481d4e90aff0806968a3242c3ef0ed7db9081585ecb0d2718e"
       },
       {
         "type": "exe",
         "arch": "x64",
-        "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.4/XConnectVPNInstaller-3.0.4.exe",
-        "size": 296448,
-        "sha256": "cc7599dc89f9cf7af28f85d73268e7bf27beaa60d646ae7a7dc1118b6cbf3935"
+        "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.5/XConnectVPNInstaller-3.0.5.exe",
+        "size": 295936,
+        "sha256": "cd0691bb9a39d992fbb802b2f660aaa4de39e06b1e828167158289c7f3712880"
       }
     ],
     "minimum_supported_version": "0.0.0"
   },
   "history": [
+    {
+      "version": "3.0.4",
+      "build": 5,
+      "released_at": "2026-12-07T16:47:29Z",
+      "title": "XConnect VPN 3.0.4",
+      "notes": "Основной домен приложения: xconnect-wpn.cc.\n\n- Добавлено автоматическое переключение API и кабинета на резервные домены при сетевой ошибке.\n- Сохранено штатное обновление истёкшей сессии, без повторной отправки неопределённых запросов.\n- Обновлены ссылки на сайт, кабинет и документы.\n\nСсылки на подписки и настройки VPN не меняются. Обновления по-прежнему проверяются через GitHub.",
+      "mandatory": false,
+      "release_page": "https://github.com/MountOnce/XConnect_Client/releases/tag/v3.0.4",
+      "artifacts": [
+        {
+          "type": "zip",
+          "arch": "x64",
+          "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.4/XConnectVPN-3.0.4.zip",
+          "size": 53613831,
+          "sha256": "aa7bec1c69e1709e2231b29252836661cda7cdc841407c67d8069517727cde4e"
+        },
+        {
+          "type": "exe",
+          "arch": "x64",
+          "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.4/XConnectVPNInstaller-3.0.4.exe",
+          "size": 296448,
+          "sha256": "cc7599dc89f9cf7af28f85d73268e7bf27beaa60d646ae7a7dc1118b6cbf3935"
+        }
+      ],
+      "minimum_supported_version": "0.0.0"
+    },
     {
       "version": "3.0.2",
       "build": 3,
