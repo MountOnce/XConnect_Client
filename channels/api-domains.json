@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "domains": [
+    "app-api.xconnect-wpn.cc",
+    "app-api.x-servers.xyz",
+    "app-api.wpn-sub.xyz",
+    "app-api.xconnect-vpn.xyz",
+    "app-api.xconnect-vpn.cc"
+  ]
+}
