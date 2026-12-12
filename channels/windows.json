@@ -21,9 +21,9 @@
       {
         "type": "exe",
         "arch": "x64",
-        "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.5/XConnectVPNInstaller-3.0.5.exe",
+        "url": "https://github.com/MountOnce/XConnect_Client/releases/download/v3.0.5/XConnectVPNInstaller-3.0.5-fixed.exe",
         "size": 295936,
-        "sha256": "cd0691bb9a39d992fbb802b2f660aaa4de39e06b1e828167158289c7f3712880"
+        "sha256": "c7322ab8bac598c179a2100ff321a4c5c3012550f45ec3d39de42903c6378268"
       }
     ],
     "minimum_supported_version": "0.0.0"
